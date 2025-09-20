@@ -1,0 +1,13 @@
+[{"name":"hello",
+  "age": 30,
+   "place":"gwalior"},
+
+{"name":"kitty",
+  "age": 20,
+   "place":"guwahati"},
+{"name":"puppy",
+  "age": 10,
+   "place":"gaziabad"}
+
+
+]

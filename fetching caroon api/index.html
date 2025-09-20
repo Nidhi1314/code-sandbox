@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <style>
+      
+        body{
+            display: flex;
+            justify-content: center;
+        }
+        #full
+        {
+            border-radius:20px;
+            background-color: hsl(350, 100%, 89%);
+            backdrop-filter: blur(10px);
+            width:500px;
+            height:auto;
+            display:flex;
+           
+            align-items: center;
+            flex-direction: column;
+        }
+        input{
+            border-radius:5px;
+        }
+        button{
+            border-radius:5px;
+            background-color:blue;
+            color:white;
+            font-size:20px;
+            padding:5px;
+            margin-top:10px;
+        }
+        button:hover{
+            background-color:yellow;
+            color:black;
+        }
+        button:active{
+            background-color:orange;
+            color:black;
+        }
+       
+    </style>
+    <div id="full">
+    <div id="hello">
+    
+    <input id="pokemonname" type="text" placeholder="enter pokemon name" style="font-size:30px;">
+    <button  onclick="fetchdata()" id="search">search</button>
+</div>
+<div id="display"><img src="" id="output" alt="pokemon" style="display:none;"></div>
+</div>
+    <script src="index.js"></script>
+</body>
+</html>

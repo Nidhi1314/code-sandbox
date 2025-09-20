@@ -1,0 +1,35 @@
+h1{
+
+    color: red;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+    text-align: center;
+}
+#counter
+{
+    display: block;
+    
+    text-align:center;
+    font-size: 50px;
+    font-family:Helvetica;
+}
+#buttons
+{
+    text-align:center;
+    padding: 10px;
+    font-size: 20px;
+
+}
+.bt
+{
+    padding:5px;
+    font-size:20px;
+    color:white;
+    background-color: darkblue;
+    cursor:pointer;
+    border-radius:10px;
+    transition: background-color 0.25s;
+}
+.bt:hover{
+    background-color:rgb(123, 123, 222);
+}

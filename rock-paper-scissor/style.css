@@ -1,0 +1,45 @@
+body{
+    font-family:Verdana, Geneva, Tahoma, sans-serif, Helvetica, sans-serif;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+h1{
+    font-size:30px;
+    color:rgb(137, 48, 7);
+
+}
+button{
+    margin-right:10px;
+    cursor:pointer;
+    font-size:80px;
+    box-shadow:4px 5px 2px rgb(127, 126, 126);
+    border:2px solid black;
+    border-radius:10px;
+    background-color:hsl(320, 73%, 50%)
+}
+button:hover{
+    transition: 0.5s ease-in-out;
+    background-color:beige;
+}
+button:active{
+    background-color:rgb(255, 255, 255);
+
+}
+#bt
+{
+    margin:50px;
+    
+}
+#choices
+{
+    font-weight:bold;
+    font-size:30px;
+    margin:30px
+}
+#result
+{
+    margin-top:30px;
+    margin-top:20px;
+}
